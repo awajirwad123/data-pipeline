@@ -3,6 +3,13 @@
 A hybrid Python + Go ETL pipeline that extracts records from operational databases,
 transforms and validates them, and loads them into the analytics data warehouse.
 
+
+## Architecture Diagram
+
+![data-pipeline ETL architecture diagram](docs/architecture.png)
+
+*ETL stages: Sources → Ingest → Transform → Load → Monitor, orchestrated by Airflow*
+
 ## Purpose
 
 `data-pipeline` is the single canonical path for moving operational data to the
